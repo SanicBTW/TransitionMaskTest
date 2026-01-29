@@ -1,0 +1,11 @@
+﻿{
+  "solution": {
+    "path": "TransCircTest.sln",
+    "projects": [
+      "TransCircTest.Desktop\\TransCircTest.Desktop.csproj",
+      "TransCircTest.Game\\TransCircTest.Game.csproj",
+      "TransCircTest.Game.Tests\\TransCircTest.Game.Tests.csproj",
+      "TransCircTest.Resources\\TransCircTest.Resources.csproj"
+    ]
+  }
+}
