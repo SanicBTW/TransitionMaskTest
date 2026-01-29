@@ -28,7 +28,7 @@ namespace TransCircTest.Game
         [BackgroundDependencyLoader]
         private void load()
         {
-            Resources.AddStore(new DllResourceStore(typeof(TransCircTestResources).Assembly));
+            Resources.AddStore(new DllResourceStore(TransCircTestResources.ResourceAssembly));
         }
     }
 }
